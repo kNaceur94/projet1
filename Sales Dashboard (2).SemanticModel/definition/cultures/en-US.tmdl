@@ -4568,33 +4568,6 @@ cultureInfo en-US
 			      ],
 			      "SemanticType": "Time"
 			    },
-			    "calendar.year": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "Calendar",
-			          "ConceptualProperty": "Year"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "year": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "yr": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.736
-			          }
-			        }
-			      ],
-			      "SemanticType": "Time"
-			    },
 			    "calendar.month_num": {
 			      "Definition": {
 			        "Binding": {
